@@ -34,7 +34,7 @@
       "label": "Ionic serve (localhost)",
       "type": "shell",
       "command": "npx",
-      "args": [ "ionic", "serve", "--port=8100", "--host=localhost"],
+      "args": [ "ionic", "serve", "--url=http://localhost:8100"],
       "isBackground": true,
       "options": {
         "cwd": "${workspaceFolder}",
