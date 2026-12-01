@@ -2,6 +2,7 @@ package com.github.nicorac.bcrgui;
 
 import android.os.Bundle;
 
+import androidx.activity.EdgeToEdge;
 import com.getcapacitor.BridgeActivity;
 
 import com.github.nicorac.plugins.androiddatetimesettings.AndroidDateTimeSettingsPlugin;
@@ -18,6 +19,7 @@ public class MainActivity extends BridgeActivity {
     registerPlugin(AudioPlayerPlugin.class);
     registerPlugin(BcrGuiPlugin.class);
     super.onCreate(savedInstanceState);
+    EdgeToEdge.enable(this);
   }
 
 }
