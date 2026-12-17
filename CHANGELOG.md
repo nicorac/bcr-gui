@@ -1,5 +1,15 @@
 # Version history
 
+## Version 1.16.1 (2026-12-17)
+
+New features:
+
+* Updated Romanian and Chinese simplified translation
+
+Bug fixes:
+
+* Fixed missing contacts permission prompt at recordings refresh (#263)
+
 ## Version 1.16.0 (2026-10-25)
 
 Security:
