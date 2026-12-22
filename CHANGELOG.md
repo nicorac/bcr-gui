@@ -1,5 +1,15 @@
 # Version history
 
+## Version 1.16.2 (2026-12-22)
+
+New features:
+
+* Added Portuguese (Portugal) translation (thanks to @Bogolha)
+
+Bug fixes:
+
+* Updated Persian translation
+
 ## Version 1.16.1 (2026-12-17)
 
 New features:
