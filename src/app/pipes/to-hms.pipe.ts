@@ -12,9 +12,11 @@ export class ToHmsPipe implements PipeTransform {
 }
 
 export function toHms(totalSeconds: number): string {
-  const hours = Math.floor(totalSeconds / 3600);
-  const minutes = Math.floor((totalSeconds % 3600) / 60);
-  const seconds = Math.round(totalSeconds % 60);
+  // round first, so that 59.96 becomes 1:00 instead of 0:60
+  const rounded = Math.round(totalSeconds);
+  const hours = Math.floor(rounded / 3600);
+  const minutes = Math.floor((rounded % 3600) / 60);
+  const seconds = rounded % 60;
   let result = `${minutes
     .toString()
     .padStart(1, '0')}:${seconds.toString().padStart(2, '0')}`;
