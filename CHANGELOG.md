@@ -1,5 +1,12 @@
 # Version history
 
+## Version 1.16.3 (2026-12-29)
+
+Bug fixes:
+
+* Round playback time before splitting it into minutes and seconds (#276, thanks to @monlex13)
+* Fixed missing file provider config in app manifest (1.16 regression) (#266)
+
 ## Version 1.16.2 (2026-12-22)
 
 New features:
